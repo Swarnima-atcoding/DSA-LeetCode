@@ -1,5 +1,6 @@
+//this is leet
 public class RemoveAllDuplicates {
-    public boolean removeDuplicates(String s) {
+    public String removeDuplicates(String s) {
         Stack<Character> stack = new Stack<>();
         for(char c : s.toCharArray()){
             if(!stack.isEmpty() && stack.peek() == c){
